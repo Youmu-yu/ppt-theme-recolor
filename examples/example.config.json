@@ -1,0 +1,17 @@
+{
+  "output": "output/我的PPT_换色.pptx",
+  "themes": {
+    "ppt/theme/theme1.xml": {
+      "accents": [
+        "#39A9DF",
+        "#E6B533",
+        "#39A9DF",
+        "#E6B533",
+        "#39A9DF",
+        "#E6B533"
+      ],
+      "overrides": {}
+    }
+  },
+  "slide_theme": {}
+}
