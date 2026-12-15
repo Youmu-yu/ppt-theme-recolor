@@ -67,7 +67,7 @@ python tests/make_test_pptx.py /tmp/test.pptx
 
 Recolor the whole presentation without touching the layout. The tool edits theme and shape colors directly inside the `.pptx`, and produces a new file + a change report + before/after schematics — fully auditable and reversible.
 
-![Showcase](assets/showcase.png)
+![Showcase](assets/showcase-en.png)
 
 ## Features
 
